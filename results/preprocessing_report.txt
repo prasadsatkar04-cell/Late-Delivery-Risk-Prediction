@@ -1,0 +1,13 @@
+ML PREPROCESSING REPORT
+========================
+Total Records: 180519
+Training Records: 144415
+Testing Records: 36104
+
+Numerical Features: 23
+Categorical Features: 17
+
+Processed Features: 5803
+
+Removed Columns:
+['Late_delivery_risk', 'Days for shipping (real)', 'Delivery Status', 'Order Status', 'shipping date (DateOrders)', 'order date (DateOrders)', 'Customer Fname', 'Customer Lname', 'Customer Street', 'Customer Id', 'Order Customer Id', 'Order Id', 'Order Item Id', 'Product Card Id', 'Category Id', 'Department Id', 'Customer Zipcode', 'Order Profit Per Order', 'Benefit per order', 'Order Item Profit Ratio', 'Profit Margin']

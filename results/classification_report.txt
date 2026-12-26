@@ -1,0 +1,18 @@
+LATE DELIVERY RISK - CLASSIFICATION REPORT
+
+              precision    recall  f1-score   support
+
+     On Time       0.62      0.88      0.73     16308
+        Late       0.85      0.56      0.68     19796
+
+    accuracy                           0.70     36104
+   macro avg       0.74      0.72      0.70     36104
+weighted avg       0.75      0.70      0.70     36104
+
+
+MODEL METRICS
+Accuracy: 0.7049
+Precision: 0.8508
+Recall: 0.5599
+F1 Score: 0.6753
+ROC-AUC: 0.7819

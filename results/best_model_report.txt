@@ -1,0 +1,20 @@
+MACHINE LEARNING MODEL REPORT
+==============================
+
+Best Model: XGBoost
+
+MODEL COMPARISON:
+              Model  Accuracy  Precision   Recall  F1 Score  ROC AUC
+            XGBoost  0.704853   0.850837 0.559861  0.675340 0.781862
+Logistic Regression  0.713273   0.814800 0.617397  0.702495 0.780977
+      Random Forest  0.692278   0.797547 0.588048  0.676960 0.768574
+
+BEST MODEL CLASSIFICATION REPORT:
+              precision    recall  f1-score   support
+
+     On Time       0.62      0.88      0.73     16308
+        Late       0.85      0.56      0.68     19796
+
+    accuracy                           0.70     36104
+   macro avg       0.74      0.72      0.70     36104
+weighted avg       0.75      0.70      0.70     36104

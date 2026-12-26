@@ -1,0 +1,21 @@
+Feature,Importance
+cat__Shipping Mode_Standard Class,0.1834801
+cat__Shipping Mode_Same Day,0.05622775
+cat__Shipping Mode_First Class,0.04747252
+num__Days for shipment (scheduled),0.04278123
+num__Is Express Shipping,0.0143677555
+cat__Type_TRANSFER,0.0056354953
+cat__Shipping Mode_Second Class,0.0050434265
+cat__Order State_Renania-Palatinado,0.0017763955
+cat__Order City_San Francisco de Macorís,0.0016913796
+cat__Order City_Estocolmo,0.0016039697
+cat__Order City_Toulouse,0.0015768714
+cat__Customer City_Lakewood,0.0015417495
+num__Is Standard Shipping,0.0015056804
+cat__Customer City_Fairfield,0.001500975
+cat__Type_CASH,0.0014876566
+cat__Order State_Piamonte,0.0014630615
+cat__Order Country_Irlanda,0.001445556
+cat__Customer City_Pomona,0.0014382225
+cat__Customer State_LA,0.0014197356
+cat__Order City_David,0.0014172866

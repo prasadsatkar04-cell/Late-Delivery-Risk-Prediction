@@ -1,0 +1,26 @@
+EXPLAINABLE AI REPORT
+======================
+
+Top 20 Features Influencing Model Predictions:
+
+                           Feature  Mean Absolute SHAP Value
+num__Days for shipment (scheduled)                  1.834125
+                    num__Longitude                  0.348829
+                     num__Latitude                  0.276555
+            num__Order Day Of Week                  0.275459
+       num__Order Item Cardprod Id                  0.212155
+     num__Order Item Discount Rate                  0.204825
+      num__Shipping Pressure Index                  0.161569
+          num__Order Item Discount                  0.145384
+                  num__Order Month                  0.143911
+            num__Discount Pressure                  0.129643
+          num__Order Item Quantity                  0.110569
+           num__Sales per customer                  0.100225
+     num__Order Item Product Price                  0.066613
+         num__Order Value Per Item                  0.063666
+                        num__Sales                  0.055193
+             num__Order Item Total                  0.045683
+          num__Product Category Id                  0.029593
+                num__Product Price                  0.028807
+                num__Order Zipcode                  0.023682
+ cat__Shipping Mode_Standard Class                  0.000000

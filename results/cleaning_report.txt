@@ -1,0 +1,18 @@
+LATE DELIVERY DATA CLEANING REPORT
+====================================
+Original Rows: 180519
+Duplicates Removed: 0
+Invalid Target Rows: 0
+
+Final Rows: 180519
+Final Columns: 39
+
+Removed Leakage Columns:
+['Days for shipping (real)', 'Delivery Status', 'Order Status']
+
+Removed Unnecessary Columns:
+['Customer Fname', 'Customer Lname', 'Customer Street', 'Customer Id', 'Order Customer Id', 'Product Card Id', 'Order Id', 'Order Item Id', 'Category Id', 'Department Id', 'Customer Zipcode']
+
+Missing Values:
+Order Zipcode          155679
+Product Description    180519
